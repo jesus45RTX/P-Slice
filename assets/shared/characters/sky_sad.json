@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"offsets": [3, -230],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "sky left sad"
+		},
+		{
+			"offsets": [3, -230],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "sky down sad"
+		},
+		{
+			"offsets": [3, -230],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": true,
+			"name": "sky up sad"
+		},
+		{
+			"offsets": [3, -230],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "sky right sad"
+		},
+		{
+			"offsets": [3, -230],
+			"indices": [],
+			"fps": 24,
+			"anim": "sobbing",
+			"loop": false,
+			"name": "sky sobbing"
+		},
+		{
+			"offsets": [3, -230],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "sky idle sad"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Sky_Sad",
+	"position": [20, -20],
+	"healthicon": "jesuspro50",
+	"flip_x": false,
+	"healthbar_colors": [255, 0, 0],
+	"camera_position": [10, 220],
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

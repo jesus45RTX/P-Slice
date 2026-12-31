@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [-290, -348],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "Heck-EpipIdle"
+		},
+		{
+			"offsets": [-290, -348],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": true,
+			"name": "Heck-EpipLeft"
+		},
+		{
+			"offsets": [-290, -348],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": true,
+			"name": "Heck-EpipRight"
+		},
+		{
+			"offsets": [-290, -348],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": true,
+			"name": "Heck-EpipDown"
+		},
+		{
+			"offsets": [-290, -348],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": true,
+			"name": "Heck-EpipUp"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Heck-Epiphany",
+	"position": [0, 0],
+	"healthicon": "icon-firering",
+	"flip_x": false,
+	"healthbar_colors": [255, 153, 85],
+	"camera_position": [-120, -40],
+	"sing_duration": 4,
+	"scale": 3.6,
+	"_editor_isPlayer": false
+}

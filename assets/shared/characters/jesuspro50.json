@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [50, -181],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "jesusIDLE"
+		},
+		{
+			"offsets": [50, -181],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": true,
+			"name": "jesusLEFT"
+		},
+		{
+			"offsets": [50, -181],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": true,
+			"name": "jesusRIGHT"
+		},
+		{
+			"offsets": [50, -181],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": true,
+			"name": "jesusDOWN"
+		},
+		{
+			"offsets": [50, -181],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": true,
+			"name": "jesusUP"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/jesuspro50",
+	"position": [0, 0],
+	"healthicon": "jesus",
+	"flip_x": false,
+	"healthbar_colors": [255, 0, 0],
+	"camera_position": [-490, 30],
+	"sing_duration": 4,
+	"scale": 2.2,
+	"_editor_isPlayer": false
+}

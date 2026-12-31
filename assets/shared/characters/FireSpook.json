@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [-280, -190],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Fire-SpookIdle",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [-280, -190],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Fire-SpookLeft",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [-280, -190],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Fire-SpookRight",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [-280, -190],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Fire-SpookDown",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [-280, -190],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Fire-SpookUp",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/FireSpook",
+	"position": [0, 0],
+	"healthicon": "icon-firering",
+	"flip_x": false,
+	"healthbar_colors": [255, 153, 85],
+	"camera_position": [-120, -40],
+	"sing_duration": 4,
+	"scale": 2.3,
+	"_editor_isPlayer": false
+}

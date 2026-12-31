@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				96,
+				-248
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "jesuscorrupted_idle"
+		},
+		{
+			"offsets": [
+				157,
+				-248
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "jesuscorrupted_left"
+		},
+		{
+			"offsets": [
+				-53,
+				-252
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "jesuscorrupted_right"
+		},
+		{
+			"offsets": [
+				96,
+				-248
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "jesuscorrupted_down"
+		},
+		{
+			"offsets": [
+				96,
+				-248
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "jesuscorrupted_up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/jesuscorrupto",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "mom",
+	"flip_x": false,
+	"healthbar_colors": [
+		216,
+		85,
+		142
+	],
+	"camera_position": [
+		-310,
+		120
+	],
+	"sing_duration": 4,
+	"scale": 1.8
+}
