@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Heck-Epiphany.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Heck-EpipIdle0000" x="538" y="0" width="119" height="152" frameX="-263" frameY="-66" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0001" x="538" y="0" width="119" height="152" frameX="-263" frameY="-66" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0002" x="538" y="0" width="119" height="152" frameX="-263" frameY="-66" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0003" x="239" y="297" width="119" height="152" frameX="-263" frameY="-66" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0004" x="0" y="449" width="119" height="151" frameX="-263" frameY="-67" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0005" x="538" y="152" width="119" height="152" frameX="-263" frameY="-67" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0006" x="120" y="297" width="119" height="152" frameX="-263" frameY="-67" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0007" x="358" y="297" width="119" height="152" frameX="-263" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipIdle0008" x="0" y="297" width="120" height="152" frameX="-262" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0000" x="119" y="449" width="119" height="150" frameX="-263" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0001" x="119" y="449" width="119" height="150" frameX="-263" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0002" x="119" y="449" width="119" height="150" frameX="-263" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0003" x="775" y="298" width="118" height="150" frameX="-263" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0004" x="894" y="0" width="118" height="149" frameX="-263" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0005" x="894" y="447" width="117" height="149" frameX="-263" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0006" x="657" y="451" width="118" height="149" frameX="-262" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0007" x="894" y="149" width="118" height="149" frameX="-262" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipLeft0008" x="894" y="298" width="117" height="149" frameX="-262" frameY="-68" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0000" x="775" y="0" width="119" height="149" frameX="-263" frameY="-69" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0001" x="775" y="0" width="119" height="149" frameX="-263" frameY="-69" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0002" x="775" y="0" width="119" height="149" frameX="-263" frameY="-69" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0003" x="775" y="149" width="119" height="149" frameX="-263" frameY="-69" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0004" x="775" y="598" width="118" height="149" frameX="-263" frameY="-70" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0005" x="657" y="301" width="118" height="150" frameX="-263" frameY="-70" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0006" x="775" y="448" width="118" height="150" frameX="-263" frameY="-70" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0007" x="657" y="151" width="118" height="150" frameX="-263" frameY="-71" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipDown0008" x="657" y="0" width="118" height="151" frameX="-263" frameY="-71" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0000" x="242" y="600" width="121" height="146" frameX="-264" frameY="-65" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0001" x="242" y="600" width="121" height="146" frameX="-264" frameY="-65" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0002" x="242" y="600" width="121" height="146" frameX="-264" frameY="-65" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0003" x="404" y="148" width="121" height="147" frameX="-264" frameY="-64" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0004" x="238" y="449" width="121" height="147" frameX="-264" frameY="-64" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0005" x="359" y="449" width="121" height="147" frameX="-264" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0006" x="121" y="600" width="121" height="147" frameX="-264" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0007" x="0" y="600" width="121" height="147" frameX="-264" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipUp0008" x="480" y="449" width="121" height="147" frameX="-264" frameY="-62" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0000" x="0" y="0" width="135" height="149" frameX="-267" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0001" x="0" y="0" width="135" height="149" frameX="-267" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0002" x="0" y="0" width="135" height="149" frameX="-267" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0003" x="270" y="0" width="134" height="149" frameX="-268" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0004" x="135" y="0" width="135" height="148" frameX="-268" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0005" x="268" y="149" width="134" height="148" frameX="-269" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0006" x="134" y="149" width="134" height="148" frameX="-269" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0007" x="0" y="149" width="134" height="148" frameX="-270" frameY="-63" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Heck-EpipRight0008" x="404" y="0" width="134" height="148" frameX="-270" frameY="-63" frameWidth="640" frameHeight="360"/>
+</TextureAtlas>

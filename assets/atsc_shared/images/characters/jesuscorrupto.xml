@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Jesus Corrupto Se podria decir jeje.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="jesuscorrupted_idle0000" x="722" y="949" width="239" height="330" frameX="-204" frameY="-27" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_idle0001" x="482" y="949" width="240" height="330" frameX="-202" frameY="-27" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_idle0002" x="237" y="1281" width="239" height="331" frameX="-201" frameY="-26" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_idle0003" x="1304" y="669" width="240" height="331" frameX="-199" frameY="-26" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_idle0004" x="241" y="949" width="241" height="331" frameX="-197" frameY="-26" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_idle0005" x="1304" y="0" width="240" height="332" frameX="-196" frameY="-25" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_idle0006" x="0" y="949" width="241" height="332" frameX="-194" frameY="-25" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_idle0007" x="0" y="949" width="241" height="332" frameX="-194" frameY="-25" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0000" x="476" y="1281" width="247" height="315" frameX="-210" frameY="-41" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0001" x="961" y="949" width="249" height="315" frameX="-210" frameY="-41" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0002" x="1047" y="632" width="252" height="315" frameX="-210" frameY="-41" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0003" x="1047" y="316" width="255" height="316" frameX="-210" frameY="-40" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0004" x="1047" y="0" width="257" height="316" frameX="-210" frameY="-40" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0005" x="0" y="633" width="259" height="316" frameX="-210" frameY="-40" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0006" x="0" y="0" width="261" height="317" frameX="-210" frameY="-39" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_left0007" x="0" y="0" width="261" height="317" frameX="-210" frameY="-39" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0000" x="260" y="317" width="264" height="311" frameX="-173" frameY="-46" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0001" x="259" y="633" width="262" height="312" frameX="-174" frameY="-45" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0002" x="785" y="0" width="262" height="313" frameX="-174" frameY="-44" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0003" x="523" y="0" width="262" height="314" frameX="-174" frameY="-43" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0004" x="261" y="0" width="262" height="315" frameX="-174" frameY="-42" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0005" x="785" y="313" width="260" height="315" frameX="-175" frameY="-42" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0006" x="0" y="317" width="260" height="316" frameX="-175" frameY="-41" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_down0007" x="0" y="317" width="260" height="316" frameX="-175" frameY="-41" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0000" x="1304" y="332" width="236" height="337" frameX="-179" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0001" x="1544" y="0" width="236" height="336" frameX="-179" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0002" x="1544" y="336" width="236" height="335" frameX="-179" frameY="-22" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0003" x="0" y="1281" width="237" height="334" frameX="-178" frameY="-23" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0004" x="1780" y="0" width="237" height="333" frameX="-178" frameY="-24" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0005" x="1780" y="333" width="237" height="332" frameX="-178" frameY="-25" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0006" x="1780" y="665" width="237" height="331" frameX="-178" frameY="-26" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_up0007" x="1780" y="665" width="237" height="331" frameX="-178" frameY="-26" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0000" x="1780" y="996" width="219" height="333" frameX="-179" frameY="-23" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0001" x="1544" y="671" width="218" height="333" frameX="-178" frameY="-23" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0002" x="0" y="1615" width="218" height="333" frameX="-177" frameY="-23" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0003" x="2017" y="668" width="217" height="333" frameX="-176" frameY="-23" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0004" x="2017" y="334" width="217" height="334" frameX="-175" frameY="-22" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0005" x="2017" y="0" width="217" height="334" frameX="-174" frameY="-22" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0006" x="2017" y="1001" width="215" height="334" frameX="-174" frameY="-22" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="jesuscorrupted_right0007" x="2017" y="1001" width="215" height="334" frameX="-174" frameY="-22" frameWidth="640" frameHeight="360"/>
+</TextureAtlas>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="FireSpook.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Fire-SpookIdle0000" x="883" y="526" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0001" x="664" y="531" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0002" x="883" y="0" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0003" x="332" y="531" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0004" x="498" y="531" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0005" x="883" y="263" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0006" x="1049" y="0" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0007" x="495" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookIdle0008" x="1215" y="0" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0000" x="716" y="0" width="167" height="264" frameX="-235" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0001" x="537" y="264" width="167" height="264" frameX="-235" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0002" x="716" y="264" width="166" height="264" frameX="-236" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0003" x="0" y="531" width="166" height="264" frameX="-236" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0004" x="166" y="531" width="166" height="264" frameX="-236" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0005" x="1049" y="527" width="165" height="264" frameX="-237" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0006" x="1049" y="263" width="165" height="264" frameX="-237" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0007" x="1049" y="263" width="165" height="264" frameX="-237" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookLeft0008" x="1049" y="263" width="165" height="264" frameX="-237" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0000" x="660" y="1058" width="165" height="260" frameX="-237" frameY="-78" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0001" x="330" y="1058" width="165" height="261" frameX="-237" frameY="-77" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0002" x="495" y="1058" width="165" height="261" frameX="-237" frameY="-77" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0003" x="165" y="1058" width="165" height="262" frameX="-237" frameY="-76" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0004" x="0" y="1058" width="165" height="262" frameX="-237" frameY="-76" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0005" x="1215" y="789" width="165" height="262" frameX="-237" frameY="-76" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0006" x="0" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0007" x="0" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookDown0008" x="0" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0000" x="0" y="0" width="179" height="266" frameX="-223" frameY="-72" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0001" x="358" y="0" width="179" height="265" frameX="-223" frameY="-73" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0002" x="0" y="266" width="179" height="265" frameX="-223" frameY="-73" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0003" x="179" y="0" width="179" height="265" frameX="-223" frameY="-73" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0004" x="179" y="266" width="179" height="264" frameX="-223" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0005" x="358" y="266" width="179" height="264" frameX="-223" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0006" x="537" y="0" width="179" height="264" frameX="-223" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0007" x="537" y="0" width="179" height="264" frameX="-223" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookUp0008" x="537" y="0" width="179" height="264" frameX="-223" frameY="-74" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0000" x="330" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0001" x="1215" y="526" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0002" x="825" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0003" x="990" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0004" x="165" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0005" x="1215" y="263" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0006" x="660" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0007" x="660" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="Fire-SpookRight0008" x="660" y="795" width="165" height="263" frameX="-237" frameY="-75" frameWidth="640" frameHeight="360"/>
+</TextureAtlas>

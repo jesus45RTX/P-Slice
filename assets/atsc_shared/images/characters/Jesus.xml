@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Jesusflop50.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="JesusIdle0000" x="983" y="974" width="136" height="324" frameX="-235" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0001" x="1433" y="974" width="135" height="324" frameX="-235" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0002" x="847" y="974" width="136" height="324" frameX="-234" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0003" x="1433" y="650" width="135" height="324" frameX="-234" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0004" x="1433" y="325" width="135" height="325" frameX="-234" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0005" x="1433" y="0" width="135" height="325" frameX="-234" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0006" x="1568" y="0" width="134" height="325" frameX="-234" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0007" x="1568" y="0" width="134" height="325" frameX="-234" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusIdle0008" x="1568" y="0" width="134" height="325" frameX="-234" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0000" x="597" y="324" width="144" height="324" frameX="-221" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0001" x="0" y="974" width="143" height="324" frameX="-222" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0002" x="143" y="974" width="142" height="324" frameX="-223" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0003" x="285" y="974" width="141" height="324" frameX="-225" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0004" x="426" y="974" width="141" height="324" frameX="-226" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0005" x="707" y="974" width="140" height="324" frameX="-228" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0006" x="567" y="974" width="140" height="324" frameX="-229" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusLeft0007" x="567" y="974" width="140" height="324" frameX="-229" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0000" x="669" y="648" width="166" height="326" frameX="-233" frameY="-19" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0001" x="503" y="648" width="166" height="326" frameX="-233" frameY="-19" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0002" x="336" y="648" width="167" height="326" frameX="-232" frameY="-19" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0003" x="168" y="648" width="168" height="326" frameX="-231" frameY="-19" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0004" x="0" y="648" width="168" height="326" frameX="-231" frameY="-19" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0005" x="970" y="0" width="169" height="327" frameX="-230" frameY="-18" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0006" x="800" y="0" width="170" height="327" frameX="-229" frameY="-18" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0007" x="800" y="0" width="170" height="327" frameX="-229" frameY="-18" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusDown0008" x="800" y="0" width="170" height="327" frameX="-229" frameY="-18" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0000" x="1139" y="0" width="147" height="327" frameX="-233" frameY="-18" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0001" x="1139" y="327" width="147" height="327" frameX="-233" frameY="-18" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0002" x="835" y="648" width="147" height="326" frameX="-233" frameY="-19" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0003" x="982" y="648" width="147" height="326" frameX="-233" frameY="-19" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0004" x="1286" y="0" width="147" height="325" frameX="-233" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0005" x="1286" y="325" width="147" height="325" frameX="-233" frameY="-20" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0006" x="1286" y="650" width="147" height="324" frameX="-233" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusUp0007" x="1286" y="650" width="147" height="324" frameX="-233" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0000" x="600" y="0" width="200" height="324" frameX="-234" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0001" x="0" y="0" width="200" height="324" frameX="-234" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0002" x="200" y="0" width="200" height="324" frameX="-234" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0003" x="0" y="324" width="199" height="324" frameX="-234" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0004" x="400" y="0" width="200" height="324" frameX="-233" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0005" x="199" y="324" width="199" height="324" frameX="-233" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0006" x="398" y="324" width="199" height="324" frameX="-233" frameY="-21" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="JesusRight0007" x="398" y="324" width="199" height="324" frameX="-233" frameY="-21" frameWidth="640" frameHeight="360"/>
+</TextureAtlas>

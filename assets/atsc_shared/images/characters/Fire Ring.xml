@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Fire Ring.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="FireRing-Idle0000" x="0" y="263" width="167" height="262" frameX="-235" frameY="-76" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="FireRing-Idle0001" x="501" y="0" width="167" height="262" frameX="-235" frameY="-76" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="FireRing-Idle0002" x="167" y="0" width="167" height="262" frameX="-235" frameY="-76" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="FireRing-Idle0003" x="334" y="0" width="167" height="262" frameX="-235" frameY="-76" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="FireRing-Idle0004" x="0" y="0" width="167" height="263" frameX="-235" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="FireRing-Idle0005" x="668" y="0" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="FireRing-Idle0006" x="0" y="525" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+	<SubTexture name="FireRing-Idle0007" x="0" y="525" width="166" height="263" frameX="-236" frameY="-75" frameWidth="640" frameHeight="360"/>
+</TextureAtlas>
