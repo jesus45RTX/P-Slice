@@ -1,0 +1,27 @@
+{
+	"songs": [
+		[
+			"Haiku",
+			"face",
+			[
+				165,
+				0,
+				77
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"difficulties": "Normal",
+	"weekCharacters": [
+		"",
+		"bf",
+		""
+	],
+	"storyName": "esto esta bueno jaja",
+	"weekName": "Custom Week",
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}
